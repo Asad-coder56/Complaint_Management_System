@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+scikit-learn
+pandas
+numpy
+joblib
+transformers
+torch
+sentence-transformers
+faiss-cpu
+faker
+tensorflow
+tf-keras
+matplotlib
