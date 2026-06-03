@@ -2,19 +2,85 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
 venv/
 .venv/
 env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables
 .env
+.env.local
 
-# Models & Data (Optional: ignore if you want to keep them out of git)
-# app/models/*.pkl
-# app/models/*.keras
-# app/models/*.index
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
 
-# OS
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Data files (keep organized)
+*.csv
+*.json
+*.pkl
+*.joblib
+*.h5
+*.npy
+*.npz
+
+# Models (large files)
+# Uncomment if you want to ignore large model files
+# *.keras
+# *.pb
+# *.h5
+
+# OS files
 .DS_Store
 Thumbs.db
 
+# Logs
+logs/
+*.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Temporary files
+*.tmp
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
 # Previous Zips
 *.zip
+
