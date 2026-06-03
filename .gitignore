@@ -58,11 +58,14 @@ venv.bak/
 *.npy
 *.npz
 
-# Models (large files)
-# Uncomment if you want to ignore large model files
-# *.keras
-# *.pb
-# *.h5
+# Models (large files - required for GitHub compatibility)
+*.keras
+*.pb
+*.h5
+*.safetensors
+*.pkl
+*.pickle
+*.joblib
 
 # OS files
 .DS_Store
